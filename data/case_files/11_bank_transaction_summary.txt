@@ -1,0 +1,11 @@
+BANK TRANSACTION SUMMARY  (FICTIONAL - DUMMY DATA)
+Case No: PN-2026-117
+Requested by: SI Rohan Bhatt
+Account Holder: Dev Rathore
+Account Ref: DUMMY-ACC-0091 (synthetic reference)
+
+16 Nov 2026, 12:40 PM - Credit of Rs 2,40,000 from Orion Traders, Harbor City. Narration: "consulting fees".
+17 Nov 2026, 10:15 AM - Debit of Rs 1,00,000 transferred to account ref DUMMY-ACC-0457 held by Karan Mehta.
+17 Nov 2026, 04:50 PM - Cash withdrawal of Rs 50,000 at Harbor City Market ATM.
+
+Note: Orion Traders has no recorded consulting contract with Dev Rathore. Orion Traders is the registered owner of white van HC-04-AB-2231.

@@ -1,0 +1,8 @@
+timestamp,door,badge_id,badge_holder,result,note
+2026-11-14 19:58:02,Main Entrance M1,2210,Meera Kulkarni,EXIT,Evening shift close
+2026-11-14 20:01:44,Storage Cage C1,2210,Meera Kulkarni,LOCKED,Cage locked by manager
+2026-11-14 22:30:15,Main Entrance M1,3305,Suresh Pillai,ENTRY,Night guard on duty
+2026-11-14 23:55:31,Rear Door R2,4471,Karan Mehta,ACCESS GRANTED,Badge status DEACTIVATED since 2026-10-31
+2026-11-15 00:02:48,Storage Cage C1,4471,Karan Mehta,ACCESS DENIED,Forced entry alarm triggered
+2026-11-15 00:03:10,Storage Cage C1,SYSTEM,SYSTEM,ALARM,Alarm silenced from guard console
+2026-11-15 06:45:20,Main Entrance M1,2875,Shift Supervisor,ENTRY,Morning shift start

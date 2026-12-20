@@ -1,0 +1,16 @@
+FORENSIC SCENE EXAMINATION REPORT  (FICTIONAL)
+Case No: PN-2026-117
+Examiner: Dr. Priya Nair, Regional Forensic Science Lab, Harbor City
+Date of Examination: 15 Nov 2026, 09:30
+
+Scene: Warehouse 7, Nimbus Logistics, Dockside Industrial Area.
+
+Findings at Rear Door R2: No tool marks were found on the lock of rear door R2. The door appears to have been opened using a valid access badge, not forced.
+
+Findings at Storage Cage C1: The steel mesh of the cage was cut using a bolt cutter. Glass fragments were found near the cage from a broken inspection window. The inventory register at the cage shows 4 prototype drives (model NX-9 Vault) missing, not 3.
+
+Fingerprints: Two partial fingerprints were lifted from the cage door. One partial print shows 11 matching points with the record fingerprint of Karan Mehta. The second print is unidentified.
+
+Footwear: Two different footwear impressions were found in the dust near the cage, sizes 9 and 10.
+
+The alarm console log shows the cage alarm was silenced at 00:03 on 15 Nov 2026 from the guard console.

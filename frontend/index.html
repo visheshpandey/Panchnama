@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#cfdfd0" />
+  <title>Panchnama</title>
+  <link rel="stylesheet" href="/assets/css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 8h10l3 4h13v15H3z' fill='%231d3fb0'/><path d='M8 18h16v4H8z' fill='%23ffe45c'/></svg>" />
+</head>
+<body>
+  <a class="skip" href="#view" id="skip">Skip to content</a>
+  <div class="app">
+    <aside class="side" id="side">
+      <a class="product" href="#/overview" translate="no">Panchnama</a>
+      <div class="case" id="case-card"></div>
+      <nav id="nav" aria-label="Main">
+        <a href="#/overview" data-view="overview">Overview</a>
+        <a href="#/ask" data-view="ask">Ask a question</a>
+        <h2>Findings</h2>
+        <a href="#/contradictions" data-view="contradictions">Contradictions<span class="count red" id="c-flags"></span></a>
+        <a href="#/timeline" data-view="timeline">Timeline<span class="count" id="c-events"></span></a>
+        <a href="#/entities" data-view="entities">People and things<span class="count" id="c-entities"></span></a>
+        <a href="#/graph" data-view="graph">Connections</a>
+        <h2>Case file</h2>
+        <a href="#/vault" data-view="vault">Records<span class="count" id="c-docs"></span></a>
+        <a href="#/brief" data-view="brief">Case brief<span class="count" id="c-pins"></span></a>
+        <a href="#/audit" data-view="audit">Activity log</a>
+      </nav>
+      <div class="side-foot">
+        <p>All case data is fictional. A contradiction is a lead for review, not proof.</p>
+        <p id="mode-pill"></p>
+      </div>
+    </aside>
+
+    <div class="page">
+      <header class="bar">
+        <button class="btn menu" id="menu" aria-expanded="false" aria-controls="side">Menu</button>
+        <button class="find" id="find"><span>Search the case<span class="wide">: names, numbers, records, text</span></span><kbd>Ctrl K</kbd></button>
+      </header>
+      <div class="sheet" id="sheet">
+        <main class="main" id="view" tabindex="-1"></main>
+        <aside class="source" id="drawer" aria-label="Source record">
+          <header class="source-head">
+            <div>
+              <h2 id="drawer-title"></h2>
+              <p id="drawer-kind"></p>
+            </div>
+            <button class="btn" id="drawer-close">Close</button>
+          </header>
+          <div class="source-body" id="drawer-body" tabindex="0"></div>
+          <p class="source-hash" id="drawer-meta"></p>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <div class="scrim" id="scrim"></div>
+
+  <dialog class="search" id="search" aria-label="Search the case">
+    <div class="search-top">
+      <input type="text" id="search-input" name="search" role="combobox" aria-expanded="true" aria-controls="search-results" aria-label="Search the case" autocomplete="off" spellcheck="false" placeholder="Try a name, phone number, place or word…" />
+      <button class="btn" id="search-close">Close</button>
+    </div>
+    <div class="search-results" id="search-results" role="listbox" aria-label="Results"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="/assets/vendor/vis-network.min.js" defer></script>
+  <script type="module" src="/assets/js/app.js"></script>
+</body>
+</html>

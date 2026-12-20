@@ -1,0 +1,18 @@
+CCTV FOOTAGE REVIEW NOTES  (FICTIONAL)
+Case No: PN-2026-117
+Reviewed by: HC Farhan Qureshi, Cyber Cell
+Review date: 2026-11-16T15:00:00+05:30
+Source: Nimbus Logistics DVR, Camera CAM-03 (Gate 2) and CAM-06 (Rear Lane)
+
+CAM-03 Gate 2: At 2026-11-14 23:52:10 a white van with registration HC-04-AB-2231 stops near Gate 2. No sedan car is visible in the frame between 23:30 and 00:30.
+
+CAM-03 Gate 2: At 2026-11-14 23:53:40 two persons exit the van. Both wear hooded jackets. One person carries a torch.
+
+CAM-06 Rear Lane: At 2026-11-14 23:56:05 the two persons reach rear door R2. The camera view is partly blocked by a parked trolley.
+
+CAM-06 Rear Lane: At 2026-11-15 00:21:30 the two persons return carrying a large bag and a cardboard box.
+
+CAM-03 Gate 2: At 2026-11-15 00:24:12 the white van HC-04-AB-2231 leaves without headlights.
+
+Note: DVR clock was verified against network time and found 2 minutes ahead. Times above are corrected.
+Vehicle HC-04-AB-2231 is registered to Orion Traders, Harbor City.

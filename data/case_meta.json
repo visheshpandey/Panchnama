@@ -1,0 +1,49 @@
+{
+  "case_id": "PN-2026-117",
+  "title": "Warehouse 7 Prototype Drive Theft",
+  "jurisdiction": "Dockside PS, Harbor City (fictional)",
+  "disclaimer": "All people, places, numbers and records in this case are fictional and synthetic.",
+  "default_date": "2026-11-14",
+  "entities": {
+    "PERSON": {
+      "Karan Mehta": ["Karan Mehta", "Karan", "Mehta"],
+      "Dev Rathore": ["Dev Rathore", "Dev"],
+      "Suresh Pillai": ["Suresh Pillai", "Suresh"],
+      "Meera Kulkarni": ["Meera Kulkarni"],
+      "Ravi Menon": ["Ravi Menon"],
+      "Anita Desai": ["Anita Desai"],
+      "Rohan Bhatt": ["Rohan Bhatt"],
+      "Farhan Qureshi": ["Farhan Qureshi"],
+      "Priya Nair": ["Priya Nair"],
+      "Imran Sheikh": ["Imran Sheikh"],
+      "Nikhil Mehta": ["Nikhil Mehta"]
+    },
+    "ORG": {
+      "Nimbus Logistics": ["Nimbus Logistics"],
+      "Orion Traders": ["Orion Traders", "Orion"]
+    },
+    "LOCATION": {
+      "Warehouse 7": ["Warehouse 7"],
+      "Rear Door R2": ["rear door R2", "Rear Door R2", "door R2"],
+      "Gate 2": ["Gate 2"],
+      "Storage Cage C1": ["Storage Cage C1", "secure cage", "storage cage"],
+      "Lakeview Colony": ["Lakeview Colony", "Lakeview"],
+      "Dockside Industrial Area": ["Dockside Industrial Area"],
+      "Harbor City Market": ["Harbor City Market"]
+    },
+    "OBJECT": {
+      "NX-9 Vault drives": ["NX-9 Vault", "prototype drives", "prototype storage drives"],
+      "Badge 4471": ["4471"],
+      "Badge 3305": ["3305"]
+    }
+  },
+  "suggested_questions": [
+    "Where was Karan Mehta at 11:47 PM on 14 November?",
+    "What vehicle was used in the theft?",
+    "How many drives were stolen?",
+    "How was rear door R2 opened?",
+    "Who silenced the alarm?",
+    "Who paid Dev Rathore and how much?",
+    "Was a weapon used during the burglary?"
+  ]
+}

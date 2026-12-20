@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+# Evidence must stay byte-for-byte identical, or its SHA-256 changes.
+data/case_files/* -text
+*.woff2 binary
+*.png binary

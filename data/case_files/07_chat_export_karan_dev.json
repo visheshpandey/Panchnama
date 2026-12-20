@@ -1,0 +1,14 @@
+{
+  "source": "Messaging app export from seized phone of Dev Rathore (FICTIONAL)",
+  "case_no": "PN-2026-117",
+  "extracted_by": "HC Farhan Qureshi",
+  "participants": ["Karan Mehta (+91-90000-11223)", "Dev Rathore (+91-90000-44556)"],
+  "messages": [
+    {"ts": 1794672900, "from": "Dev Rathore", "text": "Van is ready. Orion guy gave keys."},
+    {"ts": 1794674700, "from": "Karan Mehta", "text": "Leaving now. Meet at the back gate, rear door R2. My old badge still works, they never blocked it."},
+    {"ts": 1794675600, "from": "Dev Rathore", "text": "Guard will be at the front. Suresh said he will not check the rear side."},
+    {"ts": 1794680400, "from": "Karan Mehta", "text": "Reached. Parking near gate 2. Bring the cutter."},
+    {"ts": 1794682680, "from": "Dev Rathore", "text": "Got all four. Drop me at Lakeview."},
+    {"ts": 1794810600, "from": "Dev Rathore", "text": "Orion paid. Your share tomorrow."}
+  ]
+}

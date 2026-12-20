@@ -1,0 +1,9 @@
+.git
+.venv
+.env
+.pytest_cache
+**/__pycache__
+data/audit_log.jsonl
+data/uploads/*
+docs
+tests
