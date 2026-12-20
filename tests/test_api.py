@@ -46,3 +46,13 @@ def test_changed_file_is_flagged(client):
     record.write_text(record.read_text(encoding="utf-8") + "edited", encoding="utf-8")
     changed = [r["doc_id"] for r in client.get("/api/integrity").json() if not r["intact"]]
     assert changed == ["D01"]
+
+
+def test_read_only_host_uses_a_temporary_folder(tmp_path):
+    from app.config import writable_dir
+
+    assert writable_dir(tmp_path / "uploads") == tmp_path / "uploads"
+    blocked = tmp_path / "a_file"
+    blocked.write_text("not a folder")
+    fallback = writable_dir(blocked / "uploads")
+    assert fallback.is_dir() and tmp_path not in fallback.parents

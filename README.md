@@ -90,6 +90,10 @@ Panchnama/
 ├── data/
 │   ├── case_files/        12 fictional records
 │   └── case_meta.json     Case details and names
+├── index.py               Entry point for Vercel
+├── render.yaml            Render settings
+├── Dockerfile
+├── start.bat, run.sh      Start the app locally
 ├── tests/                 Engine and API tests
 └── docs/                  Demo script, UI plan, screenshots
 ```
@@ -108,8 +112,11 @@ python -m pytest -q
 
 ## Deploy
 
-- **Render:** New, Blueprint, choose this repository (`render.yaml` is included).
+- **Render (recommended):** New, Blueprint, choose this repository. `render.yaml` sets it up on the free plan.
+- **Vercel:** Add New, Project, import this repository, and keep the default settings. `index.py` is the entry point.
 - **Docker:** `docker build -t panchnama . && docker run -p 8000:8000 panchnama`
+
+On Render's free plan, uploads and the activity log are cleared when the service restarts. On Vercel they are temporary and can differ between requests, so use Render to demonstrate uploads. The 12 sample records are always there.
 
 There is no login. Anyone with the link can ask questions and upload files, so use only fictional data on a public site.
 
